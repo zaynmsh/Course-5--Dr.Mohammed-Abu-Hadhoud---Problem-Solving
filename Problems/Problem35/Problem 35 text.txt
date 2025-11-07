@@ -1,0 +1,1 @@
+Write a C++ program that generates an array filled with random numbers, then allows the user to search for a specific number and tells whether that number exists in the array or not.

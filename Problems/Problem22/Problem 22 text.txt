@@ -1,0 +1,2 @@
+Write a C++ program that reads an array of integers from the user,
+then asks for a specific number and counts how many times it appears in the array.

@@ -1,0 +1,1 @@
+Write a C++ program that fills two arrays with random numbers, then calculates a third array that contains the sum of corresponding elements from the two arrays.

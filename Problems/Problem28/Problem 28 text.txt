@@ -1,0 +1,1 @@
+Write a C++ program that fills an array with random numbers and then copies all the elements into another array.

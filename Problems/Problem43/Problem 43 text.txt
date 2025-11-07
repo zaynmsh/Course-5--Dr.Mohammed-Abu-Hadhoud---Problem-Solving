@@ -1,0 +1,2 @@
+Write a C++ program that fills an array with random numbers,
+then counts how many even numbers exist in the array and prints the result.

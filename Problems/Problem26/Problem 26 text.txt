@@ -1,0 +1,1 @@
+Write a C++ program that generates random numbers, stores them in an array, and calculates the sum of all elements in the array.

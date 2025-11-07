@@ -1,0 +1,2 @@
+Write a C++ program that reads a positive number (N) from the user and prints all perfect numbers from 1 to N.
+A perfect number is a number that equals the sum of its proper divisors (excluding itself).

@@ -1,0 +1,1 @@
+Write a C++ program that generates random numbers and finds the smallest number in an array.

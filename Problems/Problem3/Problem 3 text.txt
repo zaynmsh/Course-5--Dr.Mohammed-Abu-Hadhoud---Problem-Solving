@@ -1,0 +1,2 @@
+Write a C++ program that reads a positive number from the user and checks whether it is a perfect number or not.
+A perfect number is a number that equals the sum of all its positive divisors excluding itself.

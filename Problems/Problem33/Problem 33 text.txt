@@ -1,0 +1,2 @@
+Write a C++ program that generates a list of random license keys (or access codes).
+Each key should consist of 4 groups of 4 uppercase letters, separated by hyphens (-).

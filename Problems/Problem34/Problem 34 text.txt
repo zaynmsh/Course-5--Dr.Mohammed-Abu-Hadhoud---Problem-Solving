@@ -1,0 +1,1 @@
+Write a C++ program that generates an array of random numbers and allows the user to search for a specific number in the array.

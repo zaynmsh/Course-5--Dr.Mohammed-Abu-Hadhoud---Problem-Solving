@@ -1,0 +1,1 @@
+Write a C++ program that generates random numbers, stores them in an array, and calculates the average value of all the numbers in the array.

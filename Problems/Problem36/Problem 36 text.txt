@@ -1,0 +1,3 @@
+Write a C++ program that allows the user to manually build an array by entering numbers one by one.
+After each entry, the program asks the user if they want to add another number.
+When the user chooses to stop, the program displays the total number of elements and prints all the array elements.

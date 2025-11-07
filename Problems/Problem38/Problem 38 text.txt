@@ -1,0 +1,1 @@
+Write a C++ program that fills an array with random numbers, then copies only the odd numbers from the first array into a second array.

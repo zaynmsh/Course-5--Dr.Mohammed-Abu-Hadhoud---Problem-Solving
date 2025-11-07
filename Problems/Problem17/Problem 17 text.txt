@@ -1,0 +1,12 @@
+Write a C++ program that simulates a password guessing process.
+The program should read a 3-letter uppercase password from the user, then try all possible combinations from AAA to ZZZ until it finds the correct one.
+Please enter a 3-Letter Password (all capital)?
+CAT
+
+Trial [1] : AAA  
+Trial [2] : AAB  
+...  
+Trial [1379] : CAT  
+
+Password is CAT  
+Found after 1379 Trial(s)

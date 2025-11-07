@@ -1,0 +1,3 @@
+Write a C++ program that fills an array with random numbers,
+then copies only the distinct (unique) numbers from the first array
+into a second array without any duplicates.

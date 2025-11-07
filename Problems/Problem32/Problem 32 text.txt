@@ -1,0 +1,1 @@
+Write a C++ program that fills an array with random numbers, then copies the contents of this array into another array but in reverse order.

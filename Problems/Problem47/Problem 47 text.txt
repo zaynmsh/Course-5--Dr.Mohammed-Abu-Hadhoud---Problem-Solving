@@ -1,0 +1,1 @@
+Write a C++ program that reads a number and rounds it to the nearest integer using a custom function called MyRound.

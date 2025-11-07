@@ -1,0 +1,2 @@
+Write a C++ program that fills an array with random numbers between -100 and 100,
+then counts how many negative numbers exist in the array and prints the result.

@@ -1,0 +1,2 @@
+Write a C++ program that generates a number of random software activation keys.
+Each key consists of 4 groups of 4 capital letters separated by dashes (ABCD-EFGH-IJKL-MNOP).

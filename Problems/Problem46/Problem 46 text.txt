@@ -1,0 +1,1 @@
+Write a C++ program that reads a number and prints its absolute value using a custom function called MyABS, then compares it with the result of the built-in abs() function.

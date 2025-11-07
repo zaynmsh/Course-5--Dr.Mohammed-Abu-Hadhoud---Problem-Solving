@@ -1,0 +1,1 @@
+Write a C++ program that generates and prints random numbers within a given range.

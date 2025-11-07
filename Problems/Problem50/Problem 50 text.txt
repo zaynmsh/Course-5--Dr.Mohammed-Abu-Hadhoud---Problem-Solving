@@ -1,0 +1,1 @@
+Write a C++ program that reads a number from the user and calculates its square root using a custom function MySqrt(). The program should also display the result of the built-in C++ sqrt() function for comparison.
